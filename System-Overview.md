@@ -14,10 +14,13 @@ We will start by building the database, followed by a backend API to connect the
 
 > Profile Management
 >> Users can enter their interests, preferences, goals and availability
+
 > Matching System
 >> Compares users and finds compatibility between them
+
 > Messaging
 >> Allows users to communicate and plan activities
+
 > Notifications
 >> Tells users when they recieve new matches or messages
 
