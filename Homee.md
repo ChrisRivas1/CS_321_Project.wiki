@@ -17,7 +17,10 @@ Our proposed app helps users find friendship, dating connections, and people to 
 3. Database: store profile details, interests, availability and preferences with appropriate access controls.
 4. Matching component (future): use opt-in preferences, shared interests and overlapping availability to rank compatible profiles.
 
-**Data flow:** User submits profile -> UI validates and sends profile update -> application saves to database -> user sees confirmation and updated profile summary. Public preview only shows permitted fields.
+**Data flow:** User submits profile -> UI validates and sends profile update -> application saves to database -> user sees confirmation and updated p
+<img width="1571" height="1448" alt="CS321_Profile_Architecture_Diagram" src="https://github.com/user-attachments/assets/0922ba19-4a79-460e-8c17-c68bf56c07e9" />
+rofile summary. Public preview only shows permitted fields.
+
 
 ## Use Case Diagram
 <img width="1748" height="1236" alt="CS321_Profile_Use_Case_Diagram" src="https://github.com/user-attachments/assets/97a5e5ac-25ae-4cd5-93b8-bc945dca00e9" />
