@@ -1,0 +1,42 @@
+# Profile Management - Sprint Wiki Draft
+
+> **Draft pending team review.** This Wiki content documents proposed behavior, not completed software.
+
+## System overview
+Our proposed app helps users find friendship, dating connections, and people to join activities by comparing interests, shared availability, and selected matching preferences. Profiles are the basis for personalized suggestions. Matching, messaging, and notifications are future or separate features.
+
+## Feature list
+- Profile Management (current storyboard sprint): creation, interests, availability, preferences, profile preview and editing.
+- User Matching System: generate relevant connections using compatible user information.
+- Messaging System: allow matched users to communicate.
+- Notification System: notify users about important events.
+
+## Conceptual architecture (proposed, not implemented)
+1. User interface: profile forms, weekly availability selector, preference selector, public-profile preview.
+2. Application/API layer: validate submitted data, save and retrieve profiles, provide matching information.
+3. Database: store profile details, interests, availability and preferences with appropriate access controls.
+4. Matching component (future): use opt-in preferences, shared interests and overlapping availability to rank compatible profiles.
+
+**Data flow:** User submits profile -> UI validates and sends profile update -> application saves to database -> user sees confirmation and updated profile summary. Public preview only shows permitted fields.
+
+## Use cases (textual summary; convert to/update diagram if prior diagram is provided)
+**Actor:** Registered user.
+- Create profile
+- Select interests
+- Set weekly availability
+- Set social and matching preferences
+- Preview public profile
+- Edit public profile and visibility settings
+- Save changes and see confirmation
+
+**Secondary actor:** Matching service (reads permitted profile and preference information to propose connections).
+
+## Consolidated storyboard
+The storyboard progresses from the problem of finding compatible people to profile creation, schedule entry, preference selection and public preview. See individual sub-issue storyboards for click-by-click input and feedback.
+
+## Notes / decisions for the team
+- Agree on which fields are required vs optional.
+- A user's nationality/language preference should be optional; do not expose private matching criteria automatically.
+- Show only broad availability on a public preview unless a user explicitly opts in.
+- Keep existing `User Story: Create profile with interests #2` and its original storyboard unchanged unless the team chooses to refine it.
+- This content is a proposed refinement and should be aligned with any earlier architecture/use-case documentation.
