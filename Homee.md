@@ -19,7 +19,9 @@ Our proposed app helps users find friendship, dating connections, and people to 
 
 **Data flow:** User submits profile -> UI validates and sends profile update -> application saves to database -> user sees confirmation and updated profile summary. Public preview only shows permitted fields.
 
-## Use cases (textual summary; convert to/update diagram if prior diagram is provided)
+## Use Case Diagram
+<img width="1748" height="1236" alt="CS321_Profile_Use_Case_Diagram" src="https://github.com/user-attachments/assets/97a5e5ac-25ae-4cd5-93b8-bc945dca00e9" />
+
 **Actor:** Registered user.
 - Create profile
 - Select interests
@@ -43,3 +45,4 @@ The storyboard progresses from the problem of finding compatible people to profi
 - Keep existing `User Story: Create profile with interests #2` and its original storyboard unchanged unless the team chooses to refine it.
 - This content is a proposed refinement and should be aligned with any earlier architecture/use-case documentation.
 [00_Consolidated_Profile_Management.pdf](https://github.com/user-attachments/files/34136179/00_Consolidated_Profile_Management.pdf)
+
