@@ -39,6 +39,9 @@ Our proposed app helps users find friendship, dating connections, and people to 
 ## Consolidated storyboard
 The storyboard progresses from the problem of finding compatible people to profile creation, schedule entry, preference selection and public preview. See individual sub-issue storyboards for click-by-click input and feedback.
 [CS321_Final_Consolidated_Profile_Management.pdf](https://github.com/user-attachments/files/34440066/CS321_Final_Consolidated_Profile_Management.pdf)
+<img width="1684" height="1190" alt="CS321_Consolidated_Storyboard_Page_1" src="https://github.com/user-attachments/assets/331a21de-4570-48cf-8e68-336b0c5f09da" />
+
+<img width="1684" height="1190" alt="CS321_Consolidated_Storyboard_Page_2" src="https://github.com/user-attachments/assets/6b4e6144-4f12-40af-8cc7-bc4e040e166b" />
 
 
 
