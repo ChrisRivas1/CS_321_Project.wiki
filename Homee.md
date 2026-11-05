@@ -38,14 +38,16 @@ Our proposed app helps users find friendship, dating connections, and people to 
 
 ## Consolidated storyboard
 The storyboard progresses from the problem of finding compatible people to profile creation, schedule entry, preference selection and public preview. See individual sub-issue storyboards for click-by-click input and feedback.
+[CS321_Final_Consolidated_Profile_Management.pdf](https://github.com/user-attachments/files/34440066/CS321_Final_Consolidated_Profile_Management.pdf)
+
+
 
 ## Notes / decisions for the team
-[00_Consolidated_Profile_Management.pdf](https://github.com/user-attachments/files/34136173/00_Consolidated_Profile_Management.pdf)
 
 - Agree on which fields are required vs optional.
 - A user's nationality/language preference should be optional; do not expose private matching criteria automatically.
 - Show only broad availability on a public preview unless a user explicitly opts in.
 - Keep existing `User Story: Create profile with interests #2` and its original storyboard unchanged unless the team chooses to refine it.
 - This content is a proposed refinement and should be aligned with any earlier architecture/use-case documentation.
-[00_Consolidated_Profile_Management.pdf](https://github.com/user-attachments/files/34136179/00_Consolidated_Profile_Management.pdf)
+
 
