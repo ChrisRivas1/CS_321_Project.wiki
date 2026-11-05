@@ -60,3 +60,6 @@ The storyboard progresses from the problem of finding compatible people to profi
 - This content is a proposed refinement and should be aligned with any earlier architecture/use-case documentation.
 
 
+## Implementation Summary
+
+We are developing our MVP using JS with React and Vite, you can find the source code over in frontend/src, it is responsible for the visual ui implementation and profile management.
