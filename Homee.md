@@ -36,6 +36,10 @@ One of the main challenges our team faced was deciding which programming languag
 - Edit public profile and visibility settings
 - Save changes and see confirmation
 
+## Revised Use Case Diagram Sprint 1
+<img width="1536" height="1024" alt="Profile Management System Use Case Diagram (1)" src="https://github.com/user-attachments/assets/ad43b969-0c9d-4cf6-ac41-273f5f160598" />
+
+
 **Secondary actor:** Matching service (reads permitted profile and preference information to propose connections).
 
 ## Consolidated storyboard
