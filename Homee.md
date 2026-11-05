@@ -16,6 +16,8 @@ Our proposed app helps users find friendship, dating connections, and people to 
 2. Application/API layer: validate submitted data, save and retrieve profiles, provide matching information.
 3. Database: store profile details, interests, availability and preferences with appropriate access controls.
 4. Matching component (future): use opt-in preferences, shared interests and overlapping availability to rank compatible profiles.
+## Challenges Encountered During Sprint 1
+One of the main challenges our team faced was deciding which programming language and framework would be the best fit for our application. We wanted to choose something that would allow us to build an interactive interface while also being practical for future development. We ultimately decided to use JavaScript with React and Vite. Another challenge was figuring out how to turn our storyboards into an actual working interface. We also needed to determine which functionality was necessary for our first MVP and which features could be developed in later sprints. Overall, this sprint helped us better understand the development process and the importance of making practical design decisions before implementing additional functionality.
 
 **Data flow:** User submits profile -> UI validates and sends profile update -> application saves to database -> user sees confirmation and updated profile summary. Public preview only shows permitted fields.
 <img width="1571" height="1448" alt="CS321_Profile_Architecture_Diagram" src="https://github.com/user-attachments/assets/0922ba19-4a79-460e-8c17-c68bf56c07e9" />
