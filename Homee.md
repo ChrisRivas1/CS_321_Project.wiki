@@ -62,4 +62,16 @@ The storyboard progresses from the problem of finding compatible people to profi
 
 ## Implementation Summary
 
-We are developing our MVP using JS with React and Vite, you can find the source code over in frontend/src, it is responsible for the visual ui implementation and profile management.
+We are developing our MVP using JS with React and Vite, you can find the source code over in frontend/src, it is responsible for the visual ui implementation and profile management. For our first sprint, we developed the frontend of our Profile Management System using JavaScript, React, and Vite. Our main focus was creating a working graphical interface based on our storyboards, allowing users to enter their information, select interests, and view their profiles.
+
+The main source files are located in the `frontend/src` directory:
+
+- **`main.jsx`** — Initializes the React application and renders the main App component.
+- **`App.jsx`** — Manages the application's overall structure, navigation between screens, and profile information using React state.
+- **`components/CreateProfile.jsx`** — Handles profile creation, including entering personal information, selecting interests, and saving the profile to the application's state.
+- **`components/Profile.jsx`** — Displays the user's profile information, including their name, age, selected interests, and a sample availability section.
+- **`components/Explore.jsx`** — Contains a placeholder for the future user exploration feature.
+- **`components/Messages.jsx`** — Contains a placeholder for the future messaging feature.
+- **`App.css` and `index.css`** — Define the application's styling, layout, and overall visual appearance.
+
+At this stage, profile information is managed within the React application rather than stored permanently in a database. Additional functionality, including editable availability, matching preferences, and profile editing, remains part of the planned development work for future sprints.
