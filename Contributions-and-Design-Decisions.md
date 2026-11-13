@@ -12,4 +12,7 @@ Setup Database| Max | Completed
 Backend API Scaffolding| Chris, Azlan| Completed
 </body></html><!--EndFragment-->
 </body>
+
 ### Design Decisions
+1. Components in Frontend
+We used React components to separate different tasks to make code easier to maintain and update. This also helped to allow members to work on tasks independently. 
