@@ -52,7 +52,22 @@ Also implemented password hashing and password verification improvements for acc
 - [[Profile improvements and authentication — PR #14](https://github.com/ChrisRivas1/CS_321_Project/pull/14)](https://github.com/ChrisRivas1/CS_321_Project/pull/14)
 - [[Final PatriotAI API integration — PR #15](https://github.com/ChrisRivas1/CS_321_Project/pull/15)](https://github.com/ChrisRivas1/CS_321_Project/pull/15)
 
-**Design diagrams:** [Add links to four implemented design diagrams and their teammate approvals.]
+**Design diagrams:** 
+<img width="1649" height="430" alt="01_AI_Assistant_Use_Case" src="https://github.com/user-attachments/assets/380d9218-8b36-4131-929a-80a1365c0038" />
+<img width="2246" height="1500" alt="02_AI_Assistant_Sequence" src="https://github.com/user-attachments/assets/50d24f00-eceb-4760-b955-a372bb9d2728" />
+<img width="893" height="1117" alt="03_AI_Assistant_Activity" src="https://github.com/user-attachments/assets/fae930b6-e94d-4372-bedf-de7beb868099" />
+<img width="2246" height="1881" alt="04_Authentication_Sequence" src="https://github.com/user-attachments/assets/4ee1a6dd-31e7-4c4e-8244-b5c93f95dc7e" />
+1. AI Assistant Use Case Diagram: Illustrates how users interact with the three predefined AI assistance questions.
+
+2. AI Assistant Sequence Diagram: Describes the flow of profile information between the frontend, backend, database, and PatriotAI service.
+
+3. AI Assistant Activity Diagram: Documents question validation, retrieval of profile context, API requests, and error handling.
+
+4. Authentication Sequence Diagram: Illustrates account registration, password hashing, and password verification during sign-in.
+
+These diagrams correspond to the implemented functionality in backend/ai_assistant.py, backend/users.py, backend/db.py, and the relevant React components.
+
+Peer review: Pending verification and approval by another team member.
 
 ### Other Team Members
 
