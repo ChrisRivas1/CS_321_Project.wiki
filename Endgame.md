@@ -145,9 +145,19 @@ Also contributed the **database schema** for these features (`swipes`, `matches`
 
 
 <img width="1194" height="921" alt="activity_flows_Explore_Messaging" src="https://github.com/user-attachments/assets/60281d69-35d9-417f-a8c7-1bb325865081" />
+<img width="918" height="552" alt="mermaid-diagram (5)" src="https://github.com/user-attachments/assets/82d3a8f3-2738-4e69-81ea-82f26126c6c9" />
+<img width="788" height="754" alt="mermaid-diagram (6)" src="https://github.com/user-attachments/assets/c1308f5f-a703-4aef-81ee-787aec1b49ab" />
+<img width="1712" height="726" alt="mermaid-diagram (7)" src="https://github.com/user-attachments/assets/259ffc08-d979-4c26-bdb2-36f5f673b0be" />
+Diagram 1: Use Case Diagram
+The use case diagram illustrates how registered users interact with the messaging system. Users can search for profiles, select a recipient, compose messages, and view their conversation history. This diagram establishes the main functional requirements of the messaging component.
+Diagram 2: Component Diagram
+The component diagram illustrates the architecture of the messaging system and how different components work together. It demonstrates how React components, FastAPI, SQLite, and LocalStorage support the messaging interface. Reusing existing components and the user discovery API reduces code duplication and improves maintainability.
+Diagram 3: Sequence Diagram
+The sequence diagram illustrates how users initiate a conversation directly from the Explore page. When a user selects the Message button, the selected recipient is passed through the App component to the Messages component. This design improves the user experience by reducing unnecessary navigation and eliminating the need to search for the same profile again.
+Diagram 4: Activity Diagram
+The activity diagram illustrates the workflow of the messaging system, beginning with searching for a profile and ending with saving a message locally. The design uses progressive disclosure by displaying conversation details only after a recipient is selected. This reduces visual clutter and creates a more organized user experience.
 
-
-
+Implementation note: These diagrams represent the current messaging design, which uses LocalStorage for conversation history rather than database-backed, real-time message delivery.
 1. Explore / Matching Activity Diagram: Documents loading the candidate deck, the Pass/Like decision, swipe recording, mutual-like detection, and match creation.
 
 2. Messaging Activity Diagram: Documents opening a conversation, loading and displaying messages, sending a message (validation → store → refresh), and the polling loop for new messages.
