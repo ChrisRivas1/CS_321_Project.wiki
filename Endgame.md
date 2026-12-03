@@ -72,7 +72,70 @@ Peer review: Pending verification and approval by another team member.
 ### Other Team Members
 
 [Each member should document their implemented features, design decisions, source files, diagrams, and contributions. Specify percentages where multiple members contributed to the same component.]
+## Endgame — Messaging System
 
+### Change Log
+
+During the initial sprint, the messaging component was a placeholder. In the final sprint, the messaging interface was redesigned to allow users to search for profiles and initiate individual conversations.
+
+The default sample conversations were removed, and the messaging component was connected to the Explore page, reducing the number of steps required to initiate a conversation.
+
+### Technology Used
+
+- **JavaScript:** Handles messaging interactions and user search.
+- **React:** Manages component state, selected recipients, and conversations.
+- **Vite:** Provides the frontend development environment.
+- **CSS:** Creates a consistent and responsive messaging interface.
+- **FastAPI and SQLite:** Provide the project's backend and database infrastructure.
+
+### Contributions and Design Decisions
+
+**Developer: Qudsiya Yousaf**
+
+My contribution focused on developing and improving the messaging component. I worked on removing default conversations, implementing user search, designing the conversation interface, and integrating messaging with the Explore page.
+
+The following source files were involved:
+
+- `Messages.jsx` — Messaging interface and conversation management.
+- `Messages.css` — Messaging layout, colors, and responsive design.
+- `Explore.jsx` — Allows users to initiate conversations from discovered profiles.
+- `App.jsx` — Connects the Explore and Messages components through application navigation.
+
+### UX Categories
+
+**Search:** Users can search for profiles rather than manually navigating through available users.
+
+**Progressive Disclosure:** The messaging interface displays conversation details after the user selects a recipient, reducing unnecessary information and visual clutter.
+
+### Software Reuse
+
+The messaging component reuses the existing React navigation structure, profile information, and application styling conventions. Reusing these elements reduced code duplication and maintained consistency across the application.
+
+### UX Design Takeaways
+
+Three important design improvements were introduced:
+
+1. **User search:** Makes finding specific individuals easier.
+2. **Direct messaging from Explore:** Reduces unnecessary navigation between pages.
+3. **Organized conversation layout:** Separates the user list, conversation history, and message input to improve usability.
+
+### Software Design Takeaways
+
+Two design considerations influenced the messaging component:
+
+1. Hardcoded conversations did not represent actual user interactions. The interface was redesigned around registered user profiles.
+2. Requiring users to manually search for someone after discovering their profile created unnecessary steps. The Explore and Messages components were connected to simplify this process.
+
+### Future Development
+
+Future improvements to the messaging system include:
+
+- Real-time message delivery.
+- Persistent message history.
+- Unread message notifications.
+- Message read receipts.
+- Additional search filters.
+- Improved messaging privacy and security.
 ## 4. Software Reuse
 
 Our team used established frameworks and libraries, including React, FastAPI, and Vite, rather than implementing their underlying functionality from scratch.
