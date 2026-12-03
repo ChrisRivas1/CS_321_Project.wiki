@@ -35,7 +35,7 @@ We store Messages as strings in our SQLite Database and enter/retrieve them usin
 
 ### Design Diagrams
 
-# Relational Schema (Matching App)
+# Relational Schema
 
 Logical schema mapped from the EER model. Primary keys are **bold**, foreign keys are marked `(FK)`.
 
