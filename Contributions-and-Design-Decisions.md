@@ -6,8 +6,8 @@ For this sprint, we focused on implementing the Profile Management System. The w
 |-- | -- | --
 |Create Profile with Interests| Chris, Azlan| Completed |
 |Set Social and Matching Preferences | Chris| Completed|
-|Preview and Edit Public Profile| Siya| In-progress|
-|Set Weekly Availability| Saina | In-progress|
+|Preview and Edit Public Profile| Chris| Completed|
+|Set Weekly Availability| Chris| Completed|
 |Setup Database| Max | Completed|
 |Backend API Scaffolding| Chris, Azlan| Completed|
 |Messaging Frontend| Azlan, Siya| Completed|
