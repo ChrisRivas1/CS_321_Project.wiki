@@ -10,7 +10,11 @@ For this sprint, we focused on implementing the Profile Management System. The w
 |Set Weekly Availability| Saina | In-progress|
 |Setup Database| Max | Completed|
 |Backend API Scaffolding| Chris, Azlan| Completed|
-
+|Messaging Frontend| Azlan, Siya| Completed|
+|Messaging Backend| Azlan| Completed|
+|Matching/Swiping Functionality| Azlan| Completed|
+|Events Page| Maximo| Completed|
+|AI Profile Assistant| Saina| Completed|
 
 ### Design Decisions
 1. **Components in Frontend**
