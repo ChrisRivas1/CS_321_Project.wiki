@@ -111,8 +111,22 @@ No formal agreement minutes were recorded because the meeting did not take place
 ## 6. Takeaways from UX Design, Software Design, and Implementation
 
 ### UX Design
+Our team incorporated several UX principles to make profile management and AI assistance easier to use.
 
-[Insert three screenshots of completed product interfaces. For each, identify a specific refinement, explain why it improves usability, and connect it to a UX principle.]
+1. Direct Manipulation — Profile Availability
+
+The Edit Profile interface allows users to select their weekly availability through interactive buttons organized by day and time period. Selected options are visually highlighted, providing immediate feedback and making schedule management more intuitive than manually entering availability.
+<img width="1792" height="975" alt="Screenshot 2026-12-02 at 11 22 10 PM" src="https://github.com/user-attachments/assets/d1f4dbd8-b88c-4d51-8a75-10baa54d2e2b" />
+
+2. Progressive Disclosure — AI Assistant
+
+The AI Profile Assistant appears as a popup accessible directly from the user's profile. It presents three predefined questions, allowing users to request assistance without navigating away from their profile or composing a prompt themselves. This keeps the main profile interface uncluttered while making additional functionality accessible when needed.
+<img width="1792" height="975" alt="Screenshot 2026-12-02 at 11 22 17 PM" src="https://github.com/user-attachments/assets/fe413413-2b87-4e89-99b3-078a6c48830f" />
+
+3. Contextual Assistance — AI-Generated Suggestions
+
+When a user selects a question, the assistant retrieves relevant profile information and generates personalized suggestions using PatriotAI. The response appears within the same popup, preserving the user's context and reducing unnecessary navigation.
+<img width="1792" height="975" alt="Screenshot 2026-12-02 at 11 22 17 PM" src="https://github.com/user-attachments/assets/d134339c-819f-4f94-a6d1-54ec7e720886" />
 
 ### Software Design
 
