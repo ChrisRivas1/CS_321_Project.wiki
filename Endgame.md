@@ -93,7 +93,6 @@ When considering the events section of the application, including an integrated 
 - `backend/main.py` – FastAPI endpoints for creating, searching, joining, and leaving events.
 - `frontend/src/components/Events.jsx` – Events interface, integrated search bar, event creation form, and dynamic Join/Leave button.
 
-**Technology Used:**
 ### Technology Used
 - **JavaScript:** Handles event interactions, search functionality, and event creation.
 - **React:** Manages component state, event listings, search input, and dynamic Join/Leave buttons.
