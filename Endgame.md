@@ -156,7 +156,7 @@ Also contributed the **database schema** for these features (`swipes`, `matches`
 
 These diagrams correspond to the implemented functionality in `backend/users.py`, `backend/messages.py`, `backend/db.py`, `backend/main.py`, and the relevant React components.
 
-### Messagies Frontend — Siya
+### Messages Frontend — Siya
 
 
 ### Change Log
