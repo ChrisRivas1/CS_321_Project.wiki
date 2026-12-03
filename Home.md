@@ -1,5 +1,3 @@
-[text](url)# Profile Management - Sprint Wiki Draft
-
 > **Draft pending team review.** This Wiki content documents proposed behavior, not completed software.
 
 ## System overview
