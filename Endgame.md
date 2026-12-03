@@ -126,7 +126,7 @@ The AI Profile Assistant appears as a popup accessible directly from the user's 
 3. Contextual Assistance — AI-Generated Suggestions
 
 When a user selects a question, the assistant retrieves relevant profile information and generates personalized suggestions using PatriotAI. The response appears within the same popup, preserving the user's context and reducing unnecessary navigation.
-<img width="1792" height="975" alt="Screenshot 2026-12-02 at 11 22 17 PM" src="https://github.com/user-attachments/assets/d134339c-819f-4f94-a6d1-54ec7e720886" />
+<img width="2048" height="1114" alt="ChatGPT Image Dec 2, 2026, 11_27_17 PM" src="https://github.com/user-attachments/assets/31d6af9f-20c2-4387-a469-957d832918dc" />
 
 ### Software Design
 
