@@ -102,10 +102,61 @@ When considering the events section of the application, including an integrated 
 - **SQLite3:** Provides the database infrastructure for storing user information, events, and event attendees.
 - **SQL:** Manages database tables, primary and foreign key relationships, and event searches through the `LIKE` operator.
 
-### Other Team Members
+### Matching Functionality, Explore Page, and Messaging Backend — Azlan Choudhry
 
-[Each member should document their implemented features, design decisions, source files, diagrams, and contributions. Specify percentages where multiple members contributed to the same component.]
-## Endgame — Messaging System
+Implemented the core matching experience and the messaging system, spanning the Explore page, the swipe-based matching backend, the Matches view, and the full message persistence layer.
+
+Developed the **Explore page and matching functionality**, which:
+
+- Loads a deck of candidate profiles from the backend, one at a time, excluding the current user and anyone already swiped on.
+- Lets the user Pass or Like each candidate, recording every swipe in the database.
+- Detects a mutual like on the backend and creates a match automatically.
+- Displays an animated "It's a match!" popup, with a "Send a Message" action that opens a conversation with the new match.
+- Handles the empty state ("No more users") and a loading state so the deck never gets stuck.
+
+Developed the **Matches page**, which:
+
+- Retrieves the current user's matches from the backend and lists each matched user with their interests.
+- Provides a Message button on each match that opens a conversation directly.
+
+Developed the **Messaging system (backend + frontend)**, which:
+
+- Adds a `messages` table and a dedicated backend module for sending messages, loading a conversation between two users, and listing a user's message contacts.
+- Persists every message in the database (sender, recipient, body, timestamp) so conversations survive refreshes and are shared between both users.
+- Restricts messaging to matched users only — the contact list is derived from the matches table.
+- Provides a two-pane Messages UI with a searchable contact list, a conversation view, and a composer.
+- Polls the active conversation every few seconds so new messages from the other user appear automatically.
+
+Also contributed the **database schema** for these features (`swipes`, `matches`, and `messages` tables) and the backend routing that connects the frontend to the matching and messaging logic.
+
+**Relevant source files:**
+
+- `frontend/src/components/Explore.jsx`
+- `frontend/src/components/Match.jsx`
+- `frontend/src/components/Messages.jsx`
+- `frontend/src/components/Messages.css`
+- `backend/messages.py`
+- `backend/users.py` (matching methods: candidates, swipes, matches)
+- `backend/db.py` (`swipes`, `matches`, `messages` tables)
+- `backend/main.py` (matching and messaging routes)
+- `frontend/src/App.jsx` (tab navigation and Explore → Messaging hand-off)
+
+**Design diagrams:**
+
+
+<img width="1194" height="921" alt="activity_flows_Explore_Messaging" src="https://github.com/user-attachments/assets/60281d69-35d9-417f-a8c7-1bb325865081" />
+
+
+
+1. Explore / Matching Activity Diagram: Documents loading the candidate deck, the Pass/Like decision, swipe recording, mutual-like detection, and match creation.
+
+2. Messaging Activity Diagram: Documents opening a conversation, loading and displaying messages, sending a message (validation → store → refresh), and the polling loop for new messages.
+
+3. Relationship between the two flows: a mutual match in Explore (or the Message button on the Matches list) opens a conversation in Messaging, and Messaging contacts are limited to matched users.
+
+These diagrams correspond to the implemented functionality in `backend/users.py`, `backend/messages.py`, `backend/db.py`, `backend/main.py`, and the relevant React components.
+
+
 
 ### Change Log
 
@@ -122,12 +173,9 @@ The default sample conversations were removed, and the messaging component was c
 - **FastAPI and SQLite:** Provide the project's backend and database infrastructure.
 
 ### Contributions and Design Decisions
-<img width="1022" height="1784" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/35dc43c1-8007-430b-be19-48ae0cc5286b" />
-<img width="1166" height="920" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/8991073c-d3db-43e2-be69-391fce78ca11" />
-<img width="2436" height="1510" alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/ff352131-1d62-463b-b45d-daeb527ad7e2" />
-<img width="3354" height="1590" alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/4d0ecbfc-7b5d-430a-a347-e473abd9c00c" />
+
 **Developer: Qudsiya Yousaf**
-![alt](url)
+
 My contribution focused on developing and improving the messaging component. I worked on removing default conversations, implementing user search, designing the conversation interface, and integrating messaging with the Explore page.
 
 The following source files were involved:
@@ -152,8 +200,7 @@ The messaging component reuses the existing React navigation structure, profile 
 Three important design improvements were introduced:
 
 1. **User search:** Makes finding specific individuals easier.
-2. **Direct messaging from Explore:** Reduces unnecessary navigation between pages.
-3. **Organized conversation layout:** Separates the user list, conversation history, and message input to improve usability.
+2. **Organized conversation layout:** Separates the user list, conversation history, and message input to improve usability.
 
 ### Software Design Takeaways
 
@@ -166,8 +213,6 @@ Two design considerations influenced the messaging component:
 
 Future improvements to the messaging system include:
 
-- Real-time message delivery.
-- Persistent message history.
 - Unread message notifications.
 - Message read receipts.
 - Additional search filters.
