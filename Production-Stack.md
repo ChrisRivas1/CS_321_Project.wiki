@@ -3,7 +3,7 @@
 
 Layer | Tool | Language
 -- | -- | --
-Frontend | React | JavaScript
+Frontend | React / Vite | JavaScript
 Backend API | FastAPI | Python
 Database | SQLite | SQL
 
