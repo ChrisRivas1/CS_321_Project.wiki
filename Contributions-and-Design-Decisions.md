@@ -153,21 +153,3 @@ Logical schema mapped from the EER model. Primary keys are **bold**, foreign key
 | messageid | senderid | recipientid | body | senttime |
 |---|---|---|---|---|
 | Integer | Integer (FK) | Integer (FK) | String | String (datetime, default now) |
-
-## Multivalued Attributes
-
-None. Interests, languages, relationship goals, and availability are modeled as separate lookup entities joined through M:N relations rather than as multivalued attributes.
-
-## Assumptions
-
-- Passwords are stored as a hash (`password_hash`), never in plaintext.
-- `age` is constrained to be >= 18; `username` and `email` are unique.
-- Availability uses a fixed set of (day, period) slots seeded in `time_slots`; `user_availability` links a user to the slots they chose.
-- `interests`, `relationships` (goals), `languages`, and `time_slots` are seeded lookup entities, not user-created.
-- `matches` represents a mutual match as an unordered pair of users (stored with the smaller userid first); `matchid` is a surrogate key.
-- `swipes` records a like or pass (`liked` = 1/0); the UNIQUE (swiperid, swipeeid) constraint prevents duplicate swipes; `swipeid` is a surrogate key.
-- `messages` are directional (senderid → recipientid); `senttime` defaults to the current UTC time. A conversation is all messages between two users in either direction. Messaging is limited to matched users (enforced in application logic).
-- The legacy `availability` table present in the schema is unused and is excluded from this model.
-- Derived attributes are not included in the schema.
-
-
