@@ -69,6 +69,40 @@ These diagrams correspond to the implemented functionality in backend/ai_assista
 
 Peer review: Pending verification and approval by another team member.
 
+### Database Implementation and Events with Integrated Search Bar – Maximo Welsh
+
+I focused on the initial database structure of the database using SQLite3, which was then expanded upon by all team members and still serves as the base of the database today. As well as the entire backend and frontend of the Events section of the program aside from the visual aspect.
+
+As for the Database:
+
+- The database uses primary and foreign key relationships, allowing new tables and functionality to be easily integrated as the project expands.
+- It was initially created to support basic user profiles, interests, and availability, with all team members building upon this foundation to support additional features.
+
+When considering the events section of the application, including an integrated search bar and event attendance functionality:
+
+- Implemented two database tables for the events section: one storing the event organizer, name, location, date, time, and description, while the other keeps track of event attendees.
+- Developed an integrated search bar that uses the SQL `LIKE` operator alongside Python to retrieve events based on user input.
+- Implemented backend functionality using Python and FastAPI to allow users to create, search for, join, and leave events.
+- Integrated a single button into the UI that serves as both the Join Event and Leave Event button, dynamically switching depending on the user's attendance status, providing a more intuitive and interactive user experience.
+
+**Relevant Pull Requests:**
+[Implement SQLite database schema #13](https://github.com/ChrisRivas1/CS_321_Project/pull/13)
+
+**Relevant Source Files:**
+- `backend/db.py` – Initial database implementation and event-related tables.
+- `backend/main.py` – FastAPI endpoints for creating, searching, joining, and leaving events.
+- `frontend/src/components/Events.jsx` – Events interface, integrated search bar, event creation form, and dynamic Join/Leave button.
+
+**Technology Used:**
+### Technology Used
+- **JavaScript:** Handles event interactions, search functionality, and event creation.
+- **React:** Manages component state, event listings, search input, and dynamic Join/Leave buttons.
+- **Vite:** Provides the frontend development and testing environment.
+- **Python:** Implements backend logic and database interactions.
+- **FastAPI:** Provides API endpoints for creating, searching, joining, and leaving events.
+- **SQLite3:** Provides the database infrastructure for storing user information, events, and event attendees.
+- **SQL:** Manages database tables, primary and foreign key relationships, and event searches through the `LIKE` operator.
+
 ### Other Team Members
 
 [Each member should document their implemented features, design decisions, source files, diagrams, and contributions. Specify percentages where multiple members contributed to the same component.]
